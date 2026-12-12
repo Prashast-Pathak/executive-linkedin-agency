@@ -1,0 +1,3 @@
+[submodule "linkedin-agent-skill"]
+	path = linkedin-agent-skill
+	url = https://github.com/Jakeschincariol/linkedin-agent-skill.git
